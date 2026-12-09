@@ -1,0 +1,1 @@
+Optional: place manually verified, tightly cropped cover images here. Use the same base filename as the original.

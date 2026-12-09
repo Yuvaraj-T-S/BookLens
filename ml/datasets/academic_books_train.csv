@@ -1,0 +1,201 @@
+title,text,category
+Introduction to Algorithms,"algorithms data structures sorting graphs dynamic programming asymptotic complexity computer science cormen",Computer Science
+Data Structures and Algorithm Analysis,"algorithms trees heaps hashing recursion graph traversal time complexity programming",Computer Science
+Operating System Concepts,"operating systems processes threads cpu scheduling virtual memory deadlocks file systems silberschatz",Computer Science
+Modern Operating Systems,"operating systems kernel threads concurrency memory management ipc scheduling tanenbaum",Computer Science
+Compilers Principles Techniques and Tools,"compiler design lexical analysis parsing context free grammar syntax trees code generation aho",Computer Science
+Engineering a Compiler,"compiler construction scanner parser intermediate representation register allocation optimization",Computer Science
+Computer Networking A Top Down Approach,"computer networks tcp ip routing dns http protocols sockets transport layer kurose",Computer Science
+Computer Networks,"computer networking osi model tcp ip ethernet routing congestion control tanenbaum",Computer Science
+Database System Concepts,"relational databases sql transactions acid indexing b-tree normalization query optimization silberschatz",Computer Science
+Database Management Systems,"database systems sql relational algebra concurrency control recovery indexing",Computer Science
+Computer Organization and Design,"computer architecture risc processor pipeline assembly instructions cache memory hierarchy patterson",Computer Science
+Computer Architecture A Quantitative Approach,"processor architecture pipelining instruction level parallelism cache coherence multiprocessors",Computer Science
+Software Engineering A Practitioners Approach,"software engineering agile testing requirements software architecture uml design patterns pressman",Computer Science
+Clean Code,"software engineering refactoring unit testing modular code design principles",Computer Science
+Design Patterns Elements of Reusable Object Oriented Software,"object oriented programming design patterns inheritance polymorphism software architecture",Computer Science
+Theory of Computation,"automata formal languages finite state machines turing machines decidability complexity sipser",Computer Science
+Distributed Systems Principles and Paradigms,"distributed systems consensus raft paxos replication fault tolerance rpc tanenbaum",Computer Science
+Designing Data Intensive Applications,"distributed systems replication partitioning stream processing batch storage databases",Computer Science
+Cryptography and Network Security,"cryptography encryption aes rsa public key digital signatures network security stallings",Computer Science
+Computer Graphics Principles and Practice,"computer graphics rendering shaders ray tracing rasterization 3d geometry opengl",Computer Science
+Linear Algebra and Its Applications,"linear algebra matrices eigenvalues eigenvectors vector spaces orthogonality least squares strang",Mathematics
+Linear Algebra Done Right,"vector spaces linear maps determinants inner product spaces eigenvalues axler",Mathematics
+Introduction to Linear Algebra,"matrices gaussian elimination determinants eigenvalues orthogonal projections linear algebra",Mathematics
+Calculus Early Transcendentals,"calculus derivatives integrals limits multivariable calculus infinite series stewart",Mathematics
+Thomas Calculus,"differential calculus integral calculus partial derivatives vector calculus series",Mathematics
+Discrete Mathematics and Its Applications,"discrete mathematics combinatorics graph theory logic proofs sets recurrence relations rosen",Mathematics
+Discrete Mathematics with Applications,"propositional logic induction combinatorics graphs relations number theory",Mathematics
+Probability and Random Processes,"probability theory random variables distributions expectation markov chains stochastic processes",Mathematics
+Introduction to Probability Models,"probability distributions bayes theorem poisson processes markov chains expectation ross",Mathematics
+Numerical Analysis,"numerical methods interpolation root finding numerical integration differential equations burden",Mathematics
+Numerical Recipes,"numerical computing linear systems optimization interpolation differential equations",Mathematics
+Abstract Algebra,"group theory rings fields galois theory homomorphisms isomorphisms dummit foote",Mathematics
+Contemporary Abstract Algebra,"groups subgroups cyclic groups rings fields polynomials gallian",Mathematics
+Complex Analysis,"complex variables analytic functions contour integration cauchy residue theorem conformal mapping",Mathematics
+Partial Differential Equations,"partial differential equations fourier series wave equation heat equation laplace",Mathematics
+Ordinary Differential Equations,"differential equations laplace transforms phase plane stability eigenfunctions",Mathematics
+Principles of Mathematical Analysis,"real analysis metric spaces continuity differentiation riemann integral sequences rudin",Mathematics
+Real Analysis,"measure theory lebesgue integration metric spaces banach spaces convergence",Mathematics
+Convex Optimization,"convex sets convex functions duality linear programming gradient descent boyd",Mathematics
+Topology,"topological spaces continuity compactness connectedness fundamental group munkres",Mathematics
+Introduction to Electrodynamics,"electrodynamics maxwell equations electrostatics magnetostatics electromagnetic waves radiation griffiths",Physics
+Classical Electrodynamics,"maxwell equations boundary value problems electromagnetic radiation waveguides jackson",Physics
+Principles of Quantum Mechanics,"quantum mechanics wave function schrodinger equation operators angular momentum spin shankar",Physics
+Introduction to Quantum Mechanics,"quantum physics schrodinger equation harmonic oscillator hydrogen atom perturbation griffiths",Physics
+Modern Quantum Mechanics,"quantum mechanics ket notation operators symmetries scattering sakurai",Physics
+Classical Mechanics,"lagrangian mechanics hamiltonian mechanics rigid body motion central forces goldstein",Physics
+Analytical Mechanics,"newtonian mechanics lagrange equations hamilton principle oscillations dynamics",Physics
+Thermal Physics,"thermodynamics statistical mechanics entropy partition function boltzmann distribution kittel",Physics
+Statistical Mechanics,"ensembles phase transitions partition function thermodynamic limit pathria",Physics
+Optics,"geometrical optics wave optics interference diffraction polarization lasers hecht",Physics
+Introduction to Solid State Physics,"crystal structure bragg diffraction band theory semiconductors phonons superconductivity kittel",Physics
+Solid State Physics,"crystal lattice reciprocal lattice electron bands metals insulators ashcroft",Physics
+Concepts of Modern Physics,"special relativity photoelectric effect atomic physics nuclear physics quantum",Physics
+University Physics,"mechanics waves thermodynamics electromagnetism optics modern physics",Physics
+Fundamentals of Physics,"kinematics newton laws energy momentum electromagnetism waves halliday resnick",Physics
+Nuclear and Particle Physics,"nuclear decay fission fusion quarks standard model accelerators",Physics
+Astrophysics and Cosmology,"stellar evolution general relativity black holes cosmology redshift",Physics
+Laser Physics,"optical resonators stimulated emission photonics laser dynamics",Physics
+Computational Physics,"monte carlo molecular dynamics differential equations numerical simulation",Physics
+Acoustics and Wave Motion,"mechanical waves standing waves doppler effect resonance sound",Physics
+Organic Chemistry Structure and Function,"organic chemistry reaction mechanisms stereochemistry functional groups synthesis vollhardt",Chemistry
+Organic Chemistry,"alkanes alkenes nucleophilic substitution carbonyl reactions spectroscopy clayden",Chemistry
+Advanced Organic Chemistry,"organic synthesis pericyclic reactions stereochemistry reaction mechanisms carey",Chemistry
+Physical Chemistry,"chemical thermodynamics chemical kinetics spectroscopy quantum chemistry atkins",Chemistry
+Physical Chemistry A Molecular Approach,"quantum chemistry molecular spectroscopy statistical thermodynamics kinetics mcquarrie",Chemistry
+Inorganic Chemistry,"coordination compounds crystal field theory molecular orbitals organometallic chemistry miessler",Chemistry
+Concise Inorganic Chemistry,"periodic trends chemical bonding coordination complexes main group elements",Chemistry
+Analytical Chemistry,"chromatography titration spectroscopy mass spectrometry quantitative chemical analysis skoog",Chemistry
+Principles of Instrumental Analysis,"spectrophotometry hplc gas chromatography electroanalytical chemistry",Chemistry
+Biochemistry,"proteins enzymes amino acids metabolism dna replication molecular biochemistry lehninger",Chemistry
+Harper Illustrated Biochemistry,"enzymes metabolic pathways lipids carbohydrates molecular biology",Chemistry
+Polymer Chemistry,"polymerization macromolecular synthesis molecular weight viscoelasticity",Chemistry
+Electrochemistry Methods and Applications,"redox reactions galvanic cells voltammetry electrodes electrolytes bard",Chemistry
+Chemical Reaction Engineering,"chemical kinetics reactor design catalysis mass transfer rate law levenspiel",Chemistry
+Environmental Chemistry,"atmospheric chemistry water chemistry pollutants geochemistry",Chemistry
+Quantum Chemistry,"molecular orbital theory hartree fock vibrational spectroscopy",Chemistry
+Medicinal Chemistry,"drug design pharmacology receptor binding pharmacokinetics synthesis",Chemistry
+Surface Chemistry and Catalysis,"adsorption isotherms heterogeneous catalysis colloids interfaces",Chemistry
+Solid State Chemistry,"crystal chemistry ionic solids defects synthesis characterization",Chemistry
+Industrial Chemistry,"chemical processes petrochemicals fertilizers polymers separation",Chemistry
+Microelectronic Circuits,"mosfet bjt amplifiers operational amplifiers frequency response analog circuits sedra smith",Electronics
+Electronic Devices and Circuit Theory,"diodes transistors rectifiers bjt fet amplifiers boylestad",Electronics
+CMOS VLSI Design A Circuits and Systems Perspective,"cmos vlsi logic gates layout timing semiconductor transistors weste harris",Electronics
+Digital Integrated Circuits,"cmos inverter combinational logic sequential timing interconnect rabaey",Electronics
+Digital Signal Processing,"discrete time signals z transform fft fir iir digital filters proakis manolakis",Electronics
+Discrete Time Signal Processing,"sampling theorem dft fft digital filter design oppenheim schafer",Electronics
+Digital Design and Computer Architecture,"boolean algebra combinational sequential logic verilog fpga harris",Electronics
+Digital Logic and Computer Design,"karnaugh maps flip flops counters multiplexers morris mano",Electronics
+Embedded Systems Architecture,"microcontrollers arm cortex firmware uart spi i2c real time interrupts",Electronics
+The 8051 Microcontroller and Embedded Systems,"microcontroller assembly timers serial communication interfacing mazidi",Electronics
+Antennas and Wave Propagation,"rf engineering antenna arrays radiation pattern impedance transmission lines balanis",Electronics
+Microwave Engineering,"waveguides s parameters microstrip couplers rf circuits pozar",Electronics
+Communication Systems,"analog digital modulation am fm psk qam noise information theory haykin",Electronics
+Modern Digital and Analog Communication Systems,"modulation coding bandwidth signal noise ratio lathi",Electronics
+Design of Analog CMOS Integrated Circuits,"differential amplifiers current mirrors cmos opamps stability noise razavi",Electronics
+Semiconductor Physics and Devices,"pn junction carrier transport energy bands silicon doping neamen",Electronics
+Solid State Electronic Devices,"semiconductors diodes bipolar junction mosfet streetman",Electronics
+Op Amps and Linear Integrated Circuits,"operational amplifiers comparators oscillators active filters gayakwad",Electronics
+VLSI Test Principles and Architectures,"dft scan chains atpg bist fault simulation",Electronics
+Wireless Communications,"fading channels mimo ofdm cellular networks antennas",Electronics
+Shigleys Mechanical Engineering Design,"machine design fatigue failure stress shafts gears bearings springs fasteners budynas",Mechanical Engineering
+Design of Machine Elements,"mechanical design shafts couplings gears belt drives fatigue strength",Mechanical Engineering
+Fluid Mechanics Fundamentals and Applications,"fluid dynamics bernoulli navier stokes boundary layer pipe flow turbomachinery cengel",Mechanical Engineering
+Introduction to Fluid Mechanics,"fluid statics control volume bernoulli viscosity laminar turbulent fox",Mechanical Engineering
+Fundamentals of Heat and Mass Transfer,"conduction convection radiation heat exchangers boiling condensation incropera",Mechanical Engineering
+Heat and Mass Transfer,"thermal conductivity convection boundary layers radiation heat transfer cengel",Mechanical Engineering
+Engineering Mechanics Dynamics,"kinematics kinetics rigid bodies momentum work energy vibrations hibbeler",Mechanical Engineering
+Engineering Mechanics Statics,"equilibrium trusses frames centroids friction moments hibbeler",Mechanical Engineering
+Thermodynamics An Engineering Approach,"thermodynamic cycles entropy enthalpy turbines refrigeration rankine brayton cengel",Mechanical Engineering
+Fundamentals of Engineering Thermodynamics,"first law second law entropy ideal gas power cycles moran",Mechanical Engineering
+Manufacturing Engineering and Technology,"machining casting welding forging cnc forming metallurgy kalpakjian",Mechanical Engineering
+Theory of Machines and Mechanisms,"kinematic chains linkages cams gears flywheel governors balancing",Mechanical Engineering
+Mechanical Vibrations,"free vibration forced vibration damping modal analysis resonance rao",Mechanical Engineering
+Finite Element Analysis in Mechanical Design,"finite element method stiffness matrix mesh elasticity stress strain",Mechanical Engineering
+Robotics Modelling Planning and Control,"robot manipulator forward inverse kinematics jacobian dynamics control",Mechanical Engineering
+Internal Combustion Engine Fundamentals,"otto cycle diesel cycle spark ignition combustion emissions heywood",Mechanical Engineering
+Strength of Materials,"stress strain torsion bending moment shear force beams columns",Mechanical Engineering
+Mechanics of Materials,"axial load torsion bending deflection mohr circle buckling beer",Mechanical Engineering
+Refrigeration and Air Conditioning,"vapor compression cycle psychrometry refrigerants cooling load",Mechanical Engineering
+Gas Dynamics and Jet Propulsion,"compressible flow shock waves nozzles diffusers turbines",Mechanical Engineering
+Structural Analysis,"trusses beams frames bending moment shear force influence lines deflections hibbeler",Civil Engineering
+Basic Structural Analysis,"indeterminate structures slope deflection moment distribution matrix analysis",Civil Engineering
+Principles of Geotechnical Engineering,"soil mechanics consolidation shear strength foundations bearing capacity permeability das",Civil Engineering
+Soil Mechanics and Foundations,"soil classification compaction seepage slope stability retaining walls",Civil Engineering
+Design of Reinforced Concrete Structures,"reinforced concrete beams slabs columns footings prestressed design",Civil Engineering
+Reinforced Concrete Design,"limit state design flexure shear bond columns slabs",Civil Engineering
+Highway and Traffic Engineering,"pavement design geometric alignment traffic flow intersections transportation",Civil Engineering
+Traffic and Highway Engineering,"highway geometry bituminous mix design traffic volume garber",Civil Engineering
+Hydrology and Water Resources Engineering,"hydrologic cycle runoff hydrographs open channel flow irrigation dams",Civil Engineering
+Engineering Hydrology,"precipitation infiltration evaporation flood routing groundwater",Civil Engineering
+Surveying and Geomatics,"theodolite leveling traversing triangulation total station gis",Civil Engineering
+Plane and Geodetic Surveying,"compass surveying leveling contouring photogrammetry",Civil Engineering
+Environmental Engineering Water Supply,"water treatment filtration sedimentation sewage wastewater treatment",Civil Engineering
+Wastewater Engineering,"biological treatment activated sludge sewers effluent disposal",Civil Engineering
+Construction Planning and Project Management,"cpm pert scheduling estimation tendering concrete technology",Civil Engineering
+Concrete Technology,"cement aggregates hydration workability durability admixtures",Civil Engineering
+Design of Steel Structures,"structural steel tension compression members bolted welded plate girders",Civil Engineering
+Limit State Design of Steel Structures,"steel beams columns roof trusses connections",Civil Engineering
+Earthquake Resistant Design of Structures,"seismic loads response spectrum ductility base shear structural dynamics",Civil Engineering
+Foundation Engineering,"shallow foundations pile foundations mat foundations settlement",Civil Engineering
+Power System Analysis and Design,"power grid load flow fault analysis synchronous machines transformers transmission glover",Electrical Engineering
+Power System Engineering,"transmission lines corona load flow stability economic dispatch kothari",Electrical Engineering
+Modern Control Engineering,"feedback control pid controller root locus bode plot nyquist state space ogata",Electrical Engineering
+Control Systems Engineering,"transfer functions block diagrams stability routh hurwitz bode nise",Electrical Engineering
+Electric Machinery Fundamentals,"dc motors induction motors synchronous generators transformers torque chapman",Electrical Engineering
+Electrical Machinery,"transformers dc machines induction motor alternator armature winding bimbhra",Electrical Engineering
+Power Electronics Converters Applications,"rectifiers inverters dc dc converters choppers mosfet igbt thyristor mohan",Electrical Engineering
+Power Electronics,"scr triac phase controlled rectifiers pwm inverters rashid",Electrical Engineering
+Electrical Engineering Principles and Applications,"ac circuits three phase phasors impedance thevenin norton theorems hambley",Electrical Engineering
+Basic Electrical Engineering,"ohms law kirchhoff laws ac circuits magnetic circuits transformers",Electrical Engineering
+High Voltage Engineering,"insulation breakdown corona impulse voltage surge arresters testing naidu",Electrical Engineering
+Electrical Measurements and Instrumentation,"oscilloscopes wheatstone bridge wattmeter transducers sensors metrology sawheny",Electrical Engineering
+Power System Protection and Switchgear,"protective relays circuit breakers distance protection differential protection",Electrical Engineering
+Switchgear and Protection,"arc quenching sf6 circuit breakers overcurrent relays substations",Electrical Engineering
+Renewable Energy Electrical Systems,"solar photovoltaics wind turbines grid integration microgrids energy storage",Electrical Engineering
+Signals and Systems,"laplace transform fourier transform convolution linear time invariant oppenheim",Electrical Engineering
+Network Analysis and Synthesis,"graph theory two port networks laplace network theorems van valkenburg",Electrical Engineering
+Electric Power Distribution,"distribution feeders voltage drop substations load forecasting",Electrical Engineering
+Industrial Drives and Control,"variable frequency drives dc motor drives chopper fed drives",Electrical Engineering
+Electrical Machine Design,"magnetic circuit stator rotor winding design transformer cooling",Electrical Engineering
+Pattern Recognition and Machine Learning,"machine learning bayesian inference classification clustering gaussian mixture bishop",Data Science and AI
+Deep Learning,"deep neural networks backpropagation convolutional neural networks transformers goodfellow bengio",Data Science and AI
+Hands On Machine Learning,"scikit learn gradient boosting random forests neural networks tensorflow keras geron",Data Science and AI
+Artificial Intelligence A Modern Approach,"intelligent agents heuristic search constraint satisfaction knowledge representation planning russell norvig",Data Science and AI
+Speech and Language Processing,"natural language processing tokenization language models transformers embeddings jurafsky",Data Science and AI
+Natural Language Processing with Transformers,"pretrained language models bert gpt attention fine tuning huggingface",Data Science and AI
+The Elements of Statistical Learning,"statistical learning regression regularization decision trees boosting svm hastie",Data Science and AI
+An Introduction to Statistical Learning,"linear regression classification resampling ridge lasso random forests james",Data Science and AI
+Python for Data Analysis,"pandas numpy dataframes data wrangling time series exploratory data analysis mckinney",Data Science and AI
+Data Science from Scratch,"data science exploratory analysis probability hypothesis testing gradient descent",Data Science and AI
+Reinforcement Learning An Introduction,"markov decision process q learning temporal difference policy gradient sutton barto",Data Science and AI
+Computer Vision Algorithms and Applications,"image segmentation feature matching object detection optical flow convolutional szeliski",Data Science and AI
+Data Mining Concepts and Techniques,"association rules frequent itemsets clustering anomaly detection data warehousing han",Data Science and AI
+Machine Learning,"decision trees neural networks bayesian learning support vector machines mitchell",Data Science and AI
+Probabilistic Machine Learning,"generative models variational inference graphical models bayesian learning murphy",Data Science and AI
+Deep Learning with Python,"keras neural networks convnets recurrent networks generative deep learning chollet",Data Science and AI
+Feature Engineering for Machine Learning,"feature scaling encoding embeddings dimensionality reduction pca",Data Science and AI
+Practical Statistics for Data Scientists,"sampling bias hypothesis testing regression classification resampling",Data Science and AI
+Neural Networks and Deep Learning,"gradient descent activation functions backpropagation regularization",Data Science and AI
+Applied Predictive Modeling,"predictive modeling cross validation tuning trees bagging boosting kuhn",Data Science and AI
+Principles of Economics,"microeconomics macroeconomics supply demand inflation fiscal monetary policy mankiw",Other
+Macroeconomics,"gdp inflation unemployment monetary policy central banking blanchard",Other
+Microeconomic Theory,"consumer choice utility production monopoly game theory mas colell",Other
+University Academic Writing and Research Methods,"academic writing citations literature review research methodology thesis",Other
+Research Methodology Methods and Techniques,"sampling questionnaire research design hypothesis qualitative quantitative kothari",Other
+Engineering Ethics and Professional Practice,"professional ethics engineering law intellectual property safety codes",Other
+Introduction to Psychology,"cognitive psychology perception memory learning developmental behavior",Other
+Principles of Management and Organizational Behavior,"management leadership organizational strategy human resources planning",Other
+Organizational Behavior,"motivation team dynamics leadership culture decision making robbins",Other
+World History and Civilization,"historical analysis ancient civilizations modern history cultural studies",Other
+Business Law and Corporate Governance,"contracts corporate governance commercial law compliance partnerships",Other
+Environmental Studies and Sustainability,"sustainability biodiversity climate policy conservation ecology",Other
+Medical Terminology and Anatomy,"human anatomy physiology clinical terminology healthcare nursing",Other
+Library and Information Science,"cataloging metadata archiving digital repositories classification",Other
+Financial Accounting,"balance sheet income statement cash flows auditing depreciation",Other
+Marketing Management,"consumer behavior segmentation branding pricing strategy kotler",Other
+Sociology A Brief Introduction,"social institutions culture stratification urbanization sociology",Other
+Constitutional Law and Political Theory,"constitution governance judiciary democracy public policy",Other
+Technical Communication Principles and Practice,"technical writing presentations reports professional communication",Other
+Entrepreneurship and New Venture Creation,"startup strategy venture capital business model innovation",Other

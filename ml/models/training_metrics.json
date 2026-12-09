@@ -1,0 +1,30 @@
+{
+  "trained_at": "2026-12-05T04:01:14.527853+00:00",
+  "sample_count": 200,
+  "classes": [
+    "Chemistry",
+    "Civil Engineering",
+    "Computer Science",
+    "Data Science and AI",
+    "Electrical Engineering",
+    "Electronics",
+    "Mathematics",
+    "Mechanical Engineering",
+    "Other",
+    "Physics"
+  ],
+  "target_categories": [
+    "Computer Science",
+    "Mathematics",
+    "Physics",
+    "Chemistry",
+    "Electronics",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Data Science and AI",
+    "Other"
+  ],
+  "cv_accuracy_mean": 0.795,
+  "cv_accuracy_std": 0.051
+}

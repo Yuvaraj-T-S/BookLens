@@ -1,0 +1,11 @@
+actual\predicted,Artificial Intelligence,Civil Engineering,Computer Networks,Data Structures and Algorithms,Database Management Systems,Machine Learning,Mathematics,Mechanical Engineering,Operating Systems,Physics
+Artificial Intelligence,1,0,0,0,0,0,0,0,0,0
+Civil Engineering,0,0,0,0,0,0,0,1,0,0
+Computer Networks,0,0,1,0,0,0,0,0,0,0
+Data Structures and Algorithms,0,1,0,0,0,0,0,0,0,0
+Database Management Systems,0,0,0,0,1,0,0,0,0,0
+Machine Learning,0,0,0,0,0,1,0,0,0,0
+Mathematics,0,1,0,0,0,0,1,0,0,0
+Mechanical Engineering,0,0,0,0,0,0,0,1,0,0
+Operating Systems,0,0,1,0,0,0,0,0,0,0
+Physics,0,0,0,0,0,0,0,0,0,1

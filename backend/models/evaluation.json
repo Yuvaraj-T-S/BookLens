@@ -1,0 +1,101 @@
+{
+  "dataset_size": 30,
+  "train_size": 19,
+  "test_size": 11,
+  "classes": [
+    "Artificial Intelligence",
+    "Civil Engineering",
+    "Computer Networks",
+    "Data Structures and Algorithms",
+    "Database Management Systems",
+    "Machine Learning",
+    "Mathematics",
+    "Mechanical Engineering",
+    "Operating Systems",
+    "Physics"
+  ],
+  "accuracy": 0.6363636363636364,
+  "precision_macro": 0.6,
+  "recall_macro": 0.65,
+  "f1_macro": 0.6,
+  "precision_weighted": 0.6363636363636364,
+  "recall_weighted": 0.6363636363636364,
+  "f1_weighted": 0.606060606060606,
+  "classification_report": {
+    "Artificial Intelligence": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Civil Engineering": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Computer Networks": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 1.0
+    },
+    "Data Structures and Algorithms": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Database Management Systems": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Machine Learning": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Mathematics": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "Mechanical Engineering": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 1.0
+    },
+    "Operating Systems": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Physics": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 0.6363636363636364,
+    "macro avg": {
+      "precision": 0.6,
+      "recall": 0.65,
+      "f1-score": 0.6,
+      "support": 11.0
+    },
+    "weighted avg": {
+      "precision": 0.6363636363636364,
+      "recall": 0.6363636363636364,
+      "f1-score": 0.606060606060606,
+      "support": 11.0
+    }
+  },
+  "dataset_sha256": "0803d4af7181a872d443f7f7ebf833d60da3b14aa419bb9e517113c445f2b89a",
+  "limitation": "Small seed dataset; held-out test has approximately one record per class. Metrics are highly uncertain and are not evidence of production accuracy."
+}

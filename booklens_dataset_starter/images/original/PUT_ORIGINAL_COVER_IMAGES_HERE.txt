@@ -1,0 +1,1 @@
+Place the original camera/upload images here. Keep filenames identical to metadata_template.csv.
