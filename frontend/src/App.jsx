@@ -11,8 +11,11 @@ const BRANCHES = [
 ];
 const SUBJECTS = ['Machine Learning', 'Artificial Intelligence', 'Data Structures and Algorithms', 'Operating Systems', 'Computer Networks', 'Database Management Systems', 'Mathematics', 'Physics', 'Mechanical Engineering', 'Civil Engineering'];
 
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+
 async function api(path, options = {}) {
-  const response = await fetch(path, { credentials: 'include', ...options });
+  const url = API_BASE_URL ? API_BASE_URL + path : path;
+  const response = await fetch(url, { credentials: 'include', ...options });
   const payload = response.status === 204 ? {} : await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(payload.error || `Request failed (${response.status})`);
   return payload;

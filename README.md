@@ -96,6 +96,18 @@ For a same-origin deployment, build the frontend with `npm run build` from
 `frontend`; Flask serves the generated `frontend/dist` files from the same host
 as its API. Put that host behind HTTPS and set `COOKIE_SECURE=true`.
 
+## Deploying the frontend and API
+
+Vercel serves the React frontend. The Flask API must also be deployed to a
+Python-capable host; Vercel's static frontend does not run this Flask app.
+Set VITE_API_BASE_URL in Vercel to the HTTPS base URL of the Flask service,
+then redeploy the frontend. On the Flask host, set FRONTEND_ORIGIN to the
+exact deployed Vercel origin, COOKIE_SECURE=true, and
+COOKIE_SAMESITE=None so credentialed cross-origin requests and session
+cookies can work. Keep the Supabase service-role key and Flask secret only in
+the API host's environment variables. Do not put backend secrets in Vercel's
+VITE_ variables.
+
 ## Admin workflow
 
 1. Sign in as an admin and open **Add a book**.

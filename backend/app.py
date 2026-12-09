@@ -45,6 +45,18 @@ def create_app(test_config=None):
         raise RuntimeError("Set FLASK_SECRET_KEY in the root .env file before starting BookLens")
     logging.basicConfig(level=logging.INFO)
 
+    @app.after_request
+    def add_cors_headers(response):
+        origin = request.headers.get("Origin")
+        allowed_origin = app.config.get("FRONTEND_ORIGIN", "")
+        if origin and allowed_origin and origin == allowed_origin:
+            response.headers["Access-Control-Allow-Origin"] = origin
+            response.headers["Access-Control-Allow-Credentials"] = "true"
+            response.headers["Access-Control-Allow-Headers"] = "Content-Type"
+            response.headers["Access-Control-Allow-Methods"] = "GET, POST, PUT, PATCH, DELETE, OPTIONS"
+            response.headers.add("Vary", "Origin")
+        return response
+
     @app.get("/")
     def frontend_index():
         index = ROOT / "frontend" / "dist" / "index.html"
